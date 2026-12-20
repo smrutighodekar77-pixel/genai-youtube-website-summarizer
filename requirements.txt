@@ -1,0 +1,8 @@
+streamlit
+validators
+langchain-core
+langchain-groq
+langchain-community
+langchain-text-splitters
+youtube-transcript-api
+unstructured
